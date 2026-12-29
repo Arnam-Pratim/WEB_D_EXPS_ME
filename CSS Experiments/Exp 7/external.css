@@ -1,0 +1,56 @@
+
+/* General Styling */
+body {
+    font-family: Arial, sans-serif;
+    margin: 15px;
+}
+
+/* Block Element */
+.container {
+    border: 1px solid black;
+    width: 90%;
+    min-height: 100px;
+    padding: 5px;
+}
+
+/* Header - Block */
+header {
+    display: block;
+    background-color: lightgray;
+    text-align: center;
+    padding: 12px;
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+/* Inline Element */
+.highlight {
+    display: inline;
+    color: red;
+}
+
+/* Navigation Links - Floated */
+.navigation a {
+    float: left;
+    background-color: lavender;
+    color: black;
+    text-decoration: none;
+    padding: 8px 6px;
+    margin: 3px;
+    font-size: 13px;
+}
+
+/* Hover Effect */
+.navigation a:hover {
+    background-color: skyblue;
+}
+
+/* Second Navigation Menu */
+.secondary a {
+    background-color: lightgreen;
+}
+
+/* Clear Property */
+.clear {
+    clear: both;
+}
